@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 98 320 320">
+  <rect x="96" y="98" width="320" height="320" fill="#070509"/>
+  <g fill="#7d5788">
+    <path d="M201 157h11l39 71-4 8z"/>
+    <path d="M314 153h-8l-23 43 3 9z"/>
+    <path d="M224 317l-3 9 17 29h8z"/>
+    <path d="M308 285l4 8-41 71-6-7z"/>
+  </g>
+  <g fill="#ffe7c4">
+    <path d="M121 143h72l54 93-33 63z"/>
+    <path d="M320 143h71l-74 124-31-62z"/>
+    <path d="M276 222l32 63-52 87-32-55z"/>
+  </g>
+</svg>
